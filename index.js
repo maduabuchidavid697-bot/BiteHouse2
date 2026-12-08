@@ -299,7 +299,7 @@ if (checkoutForm) {
     $("confirm-text").textContent =
       "Thanks, " + name + "! Your order of " + items + (items === 1 ? " item" : " items") +
       " (" + money(total) + ") has been placed. Order number #" + orderNo +
-      ". No payment was taken, since this is a practice project.";
+      ". No payment was taken.;
 
     cart = [];
     updateCart();
